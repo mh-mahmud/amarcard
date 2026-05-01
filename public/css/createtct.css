@@ -1,0 +1,23 @@
+
+.switch-btn {
+  width:80px;
+  height: 40px;
+  background: #e5e5e5;
+  position: relative;
+}
+
+
+.switch-btn:before{
+  content: '';
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  background: #FFF;
+  left: 2px;
+  top: 2px;
+}
+
+input[name=switch]:checked + .switch-btn {
+  left: 42px;
+}
+
